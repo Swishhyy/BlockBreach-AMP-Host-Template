@@ -1,0 +1,15 @@
+[
+  {
+    "DisplayName": "World Name",
+    "Category": "BlockBreach",
+    "Subcategory": "World",
+    "Description": "Name of the world to open or create. Use a simple name with letters, numbers, underscores, or hyphens.",
+    "Keywords": "world,save",
+    "FieldName": "WorldName",
+    "InputType": "text",
+    "ParamFieldName": "WorldName",
+    "IsFlagArgument": false,
+    "IncludeInCommandLine": false,
+    "DefaultValue": "TestWorld"
+  }
+]
