@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "UpdateStageName": "Download BlockBreach Windows server",
+    "UpdateSourcePlatform": "Windows",
+    "UpdateSource": "GithubRelease",
+    "UpdateSourceData": "BlockBreach-Server-Windows.zip",
+    "UpdateSourceArgs": "Swishhyy/BlockBreach-AMP-Host-Template",
+    "UpdateSourceTarget": "{{$FullBaseDir}}",
+    "UnzipUpdateSource": true,
+    "OverwriteExistingFiles": true,
+    "DeleteAfterExtract": true,
+    "SkipOnFailure": false
+  }
+]

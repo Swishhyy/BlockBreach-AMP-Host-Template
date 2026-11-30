@@ -1,6 +1,6 @@
 # BlockBreach AMP Host Template
 
-AMP Generic Module template for BlockBreach dedicated servers on Windows and Linux x86-64. The template is fetched from this repository. Install a build from Unity on the AMP target before starting the instance.
+AMP Generic Module template for BlockBreach dedicated servers on Windows and Linux x86-64. The template is fetched from this repository. Windows can install or update from GitHub Releases. Linux uses a local Unity build.
 
 ## Add the template to AMP
 
@@ -8,9 +8,15 @@ AMP Generic Module template for BlockBreach dedicated servers on Windows and Lin
 2. Add `Swishhyy/BlockBreach-AMP-Host-Template:main` and click **Fetch Latest**. If the repository is already registered, fetch it again.
 3. Refresh AMP and create a **BlockBreach Dedicated Server** instance on a target that matches your build. Create a fresh instance for the first test so AMP applies the updated port definition and startup settings.
 
-## Install the build
+## Install or update Windows from GitHub Releases
 
-Copy the **contents** of the build folder into `BlockBreach/server/` under the AMP instance directory. Create the directory if needed. On Windows, the test archive wraps its contents in a `Server-Windows/` directory. Extract that directory's contents so the executable is at `BlockBreach/server/BlockBreachServer.exe`. Keep the Unity data directory, player library, runtime directories, and `steam_appid.txt` beside the executable.
+Publish a GitHub release in this template repository and attach `BlockBreach-Server-Windows.zip`. Use that exact asset name on every release. The ZIP must contain `BlockBreachServer.exe`, `BlockBreachServer_Data/`, and the other build files at its root. When zipping `Builds/Server-Windows` for a new release, select the contents of the folder.
+
+After publishing the release, click **Update** in the Windows AMP instance. AMP downloads the asset from the latest published release and extracts it into `BlockBreach/server/`. The game source repository can stay private. Assets published in this template repository's releases are public.
+
+## Manual installation
+
+For Linux or a private Windows build, copy the contents of the corresponding Unity build folder into `BlockBreach/server/` under the AMP instance directory.
 
 | AMP target | Unity build | Executable relative to the instance directory |
 | --- | --- | --- |
@@ -29,7 +35,7 @@ Use the matching client build when testing. On Linux, keep the executable bit se
 
 On first start the build creates `BlockBreach/server/config.txt` and `BlockBreach/server/permissions/`. Edit `config.txt` while stopped for settings such as server name, password, world mode, and player limit. The AMP launch arguments set the world name, port, and save directory. Back up `BlockBreach/worlds/`, `BlockBreach/server/config.txt`, and `BlockBreach/server/permissions/` before replacing a build.
 
-Installation is manual while there is no server download endpoint. The Windows paths and launch settings were checked against the supplied Windows build. A live AMP start, client join, and restart test still need to run on the matching target.
+The Windows release package was checked against the Windows build. A live AMP update, start, client join, and restart still need to be verified on a Windows AMP target.
 
 ## References
 
