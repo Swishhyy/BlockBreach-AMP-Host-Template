@@ -1,5 +1,5 @@
 Meta.DisplayName=BlockBreach Dedicated Server
-Meta.Description=BlockBreach dedicated server for Windows and Linux x86-64 with GitHub Release downloads for Windows
+Meta.Description=BlockBreach dedicated server for Windows and Linux x86-64 with OS-specific downloads from GitHub Releases
 Meta.OS=Windows, Linux
 Meta.Arch=x86_64
 Meta.Author=Swishhyy
@@ -8,7 +8,7 @@ Meta.ConfigManifest=blockbreachconfig.json
 Meta.MetaConfigManifest=blockbreachmetaconfig.json
 Meta.ConfigRoot=blockbreach.kvp
 Meta.ConfigReleaseState=NotSpecified
-Meta.ConfigVersion=3
+Meta.ConfigVersion=4
 Meta.AppConfigId=dd665c65-3175-4bca-8e20-3a72f57ee701
 App.DisplayName=BlockBreach
 App.RootDir=./BlockBreach/

@@ -10,5 +10,25 @@
     "OverwriteExistingFiles": true,
     "DeleteAfterExtract": true,
     "SkipOnFailure": false
+  },
+  {
+    "UpdateStageName": "Download BlockBreach Linux server",
+    "UpdateSourcePlatform": "Linux",
+    "UpdateSource": "GithubRelease",
+    "UpdateSourceData": "BlockBreach-Server-Linux.zip",
+    "UpdateSourceArgs": "Swishhyy/BlockBreach-AMP-Host-Template",
+    "UpdateSourceTarget": "{{$FullBaseDir}}",
+    "UnzipUpdateSource": true,
+    "OverwriteExistingFiles": true,
+    "DeleteAfterExtract": true,
+    "SkipOnFailure": false
+  },
+  {
+    "UpdateStageName": "Make BlockBreach Linux server executable",
+    "UpdateSourcePlatform": "Linux",
+    "UpdateSource": "Executable",
+    "UpdateSourceData": "/bin/chmod",
+    "UpdateSourceArgs": "+x \"{{$FullBaseDir}}BlockBreachServer.x86_64\"",
+    "SkipOnFailure": false
   }
 ]
