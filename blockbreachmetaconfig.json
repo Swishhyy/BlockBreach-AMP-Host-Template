@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "ConfigFile": "config.txt",
+    "AutoMap": true,
+    "Importable": true,
+    "ConfigType": "kvp",
+    "ConfigFormat": "{0}={1}",
+    "ConfigFormatRegex": "^\\s*(?<key>[A-Za-z][A-Za-z0-9-]*)\\s*=\\s*(?<value>.*?)\\s*$"
+  }
+]

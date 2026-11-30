@@ -30,5 +30,15 @@
     "UpdateSourceData": "/bin/chmod",
     "UpdateSourceArgs": "+x \"{{$FullBaseDir}}BlockBreachServer.x86_64\"",
     "SkipOnFailure": false
+  },
+  {
+    "UpdateStageName": "Seed BlockBreach server config if absent",
+    "UpdateSourcePlatform": "All",
+    "UpdateSource": "FetchURL",
+    "UpdateSourceData": "https://raw.githubusercontent.com/Swishhyy/BlockBreach-AMP-Host-Template/main/blockbreach-default-config.txt",
+    "UpdateSourceArgs": "config.txt",
+    "UpdateSourceTarget": "{{$FullBaseDir}}",
+    "OverwriteExistingFiles": false,
+    "SkipOnFailure": false
   }
 ]

@@ -1,0 +1,53 @@
+# BlockBreach server settings. Edit, then restart the server. Command-line options (--port 41800) override these.
+# Groups and per-player permissions live in the permissions folder.
+
+# ---- Connection
+# Address to listen on; leave blank for every network this machine has.
+ip=
+# The one port players and the server browser use, TCP and UDP. Forward both on your router.
+port=41729
+# The server's name in the server browser.
+name=BlockBreach Server
+# Password players must type to join; leave blank for none.
+password=
+# Show this server in the in-game server browser.
+public=true
+max-players=16
+# Shown to each player who joins.
+motd=Welcome to the server.
+
+# ---- Players
+# Admins: SteamID64s, comma-separated (the list command shows them). Admins get every permission.
+admins=
+# Turn away players who aren't running Steam, since their SteamID64 can't be checked.
+require-steam=true
+# Only let in admins and the players in permissions/whitelist.txt.
+whitelist=false
+
+# ---- World
+# The world to open, or create if it doesn't exist yet.
+world=TestWorld
+# survival, creative, or hardcore, for a new world.
+mode=survival
+# Seed for a new world; 0 picks one at random.
+seed=0
+# Hold the clock, weather, and sieges while nobody is connected.
+pause-when-empty=true
+autosave-minutes=5
+# Where worlds are saved, relative to this folder.
+save-dir=../worlds
+
+# ---- Performance: lower these for small machines, raise them for big ones.
+# Chunks of 16 blocks loaded and simulated around each player (3 to 24); this costs the most CPU and memory.
+render-distance=9
+# Wild animals in the whole world, and around each player (tame animals don't count).
+max-animals=40
+animals-per-player=12
+# How far from a player animals live, in blocks (24 to 200).
+animal-range=72
+# Undead alive at once; a siege holds back the rest until there is room (4 to 500).
+max-undead=80
+# Seconds before loose items on the ground clear away (30 to 3600).
+drop-lifetime=300
+# Updates a second. 30 is recommended: the game is tuned for it, and other values may give unexpected results.
+server-tick-rate=30
