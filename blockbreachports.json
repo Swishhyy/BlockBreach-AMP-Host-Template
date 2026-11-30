@@ -1,9 +1,9 @@
 [
   {
-    "Protocol": "TCP",
+    "Protocol": "Both",
     "Port": 41729,
     "Ref": "GamePort",
-    "Name": "Game Port",
-    "Description": "Direct-IP BlockBreach game traffic"
+    "Name": "Game and Steam Query Port",
+    "Description": "One port number for BlockBreach gameplay (TCP) and Steam server queries (UDP)"
   }
 ]
