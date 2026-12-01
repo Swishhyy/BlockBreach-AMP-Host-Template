@@ -4,6 +4,10 @@ Add `Swishhyy/BlockBreach-AMP-Host-Template:main` under AMP's **Configuration Re
 
 The application update installs the latest published GitHub release. The v0.4.0 release provides `BlockBreach-Server-Linux.zip` and `BlockBreach-Server-Windows.zip`. Each archive contains the server executable and Unity data folder at its root. AMP extracts them into `BlockBreach/server/`, applies the executable bit on Linux, and seeds `config.txt` only if it is missing.
 
+## Linux runtime dependencies
+
+Template config version 12 adds GTK 3 to the AMP Debian container for Unity App UI. After fetching the template, update the AMP instance so it can reprovision the container, then run the game application's Update stage to download the Steamworks runtime via SteamCMD. The updater installs the 64-bit Steam client library to the AMP service user's `~/.steam/sdk64/`. Check the update log for both Steamworks stages. If SteamCMD is unavailable, the game can still start in direct-IP mode without Steam listing or identity verification.
+
 ## Recover an existing instance from the `--main` manifest error
 
 1. Back up the world saves, `config.txt`, and the permissions directory. Fetch the configuration repository and check the deployment log for a successful fetch.

@@ -40,5 +40,21 @@
     "UpdateSourceTarget": "{{$FullBaseDir}}",
     "OverwriteExistingFiles": false,
     "SkipOnFailure": false
+  },
+  {
+    "UpdateStageName": "Download Steamworks Linux runtime",
+    "UpdateSourcePlatform": "Linux",
+    "UpdateSource": "SteamCMD",
+    "UpdateSourceData": "1007",
+    "UpdateSourceTarget": "{{$FullRootDir}}.steam-redist/",
+    "SkipOnFailure": true
+  },
+  {
+    "UpdateStageName": "Install 64-bit Steam client library",
+    "UpdateSourcePlatform": "Linux",
+    "UpdateSource": "Executable",
+    "UpdateSourceData": "/bin/sh",
+    "UpdateSourceArgs": "-c \"install -D -m 0644 \\\"{{$FullRootDir}}.steam-redist/linux64/steamclient.so\\\" \\\"$HOME/.steam/sdk64/steamclient.so\\\"\"",
+    "SkipOnFailure": true
   }
 ]
