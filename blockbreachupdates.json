@@ -15,7 +15,7 @@
     "UpdateStageName": "Download BlockBreach Linux server",
     "UpdateSourcePlatform": "Linux",
     "UpdateSource": "GithubRelease",
-    "UpdateSourceData": "BlockBreach-Server-Linux.tar.gz",
+    "UpdateSourceData": "BlockBreach-Server-Linux.zip",
     "UpdateSourceArgs": "Swishhyy/BlockBreach-AMP-Host-Template",
     "UpdateSourceTarget": "{{$FullBaseDir}}",
     "UnzipUpdateSource": true,
